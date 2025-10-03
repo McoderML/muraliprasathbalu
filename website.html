@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Murali Prasath Balu - Senior Mechanical Design Engineer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanta/0.5.24/vanta.birds.min.js"></script>
+    <style>
+        .hero-bg {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 50%, #60a5fa 100%);
+        }
+        .text-gradient {
+            background: linear-gradient(135deg, #3b82f6, #1e3a8a);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        .skill-bar {
+            height: 6px;
+            background: #e5e7eb;
+            border-radius: 3px;
+            overflow: hidden;
+        }
+        .skill-progress {
+            height: 100%;
+            background: linear-gradient(90deg, #3b82f6, #1e3a8a);
+            border-radius: 3px;
+            transition: width 1s ease-in-out;
+        }
+        .project-card {
+            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+            border: 1px solid #e2e8f0;
+        }
+        .contact-form {
+            background: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 100%);
+        }
+        #vanta-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+        }
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-white/90 backdrop-blur-md z-50 border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="font-bold text-xl text-gray-900">Murali Prasath Balu</div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-gray-700 hover:text-blue-600 transition-colors">Home</a>
+                    <a href="#about" class="text-gray-700 hover:text-blue-600 transition-colors">About</a>
+                    <a href="#skills" class="text-gray-700 hover:text-blue-600 transition-colors">Skills</a>
+                    <a href="#projects" class="text-gray-700 hover:text-blue-600 transition-colors">Projects</a>
+                    <a href="#experience" class="text-gray-700 hover:text-blue-600 transition-colors">Experience</a>
+                    <a href="#contact" class="text-gray-700 hover:text-blue-600 transition-colors">Contact</a>
+                </div>
+                <button class="md:hidden" onclick="toggleMobileMenu()">
+                    <i class="fas fa-bars text-gray-700"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative min-h-screen flex items-center justify-center hero-bg overflow-hidden">
+        <div id="vanta-bg"></div>
+        <div class="hero-content text-center text-white px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto">
+            <div class="mb-8">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&h=200&fit=crop&crop=face" 
+                     alt="Murali Prasath Balu" 
+                     class="w-32 h-32 rounded-full mx-auto mb-6 border-4 border-white/20 shadow-2xl">
+            </div>
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold mb-4">
+                Senior Mechanical Design Engineer
+            </h1>
+            <p class="text-xl sm:text-2xl mb-8 opacity-90">
+                Specializing in HVAC Systems • Aerospace Engineering • Precision Design
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center mb-8">
+                <a href="#contact" class="bg-white text-blue-600 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition-colors">
+                    Get In Touch
+                </a>
+                <a href="https://linkedin.com/in/muraliprasathbalu" target="_blank" class="border-2 border-white text-white px-8 py-3 rounded-full font-semibold hover:bg-white hover:text-blue-600 transition-colors">
+                    <i class="fab fa-linkedin mr-2"></i>Connect on LinkedIn
+                </a>
+            </div>
+            <div class="flex justify-center space-x-6 text-sm opacity-80">
+                <span>📧 muraliprasathbalu@gmail.com</span>
+                <span>📱 +91 944 577 3937</span>
+                <span>📍 Bangalore, India</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gradient mb-4">About Me</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Passionate about creating innovative mechanical solutions that push the boundaries of engineering excellence
+                </p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h3 class="text-2xl font-bold mb-6 text-gray-900">Engineering Excellence</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        With over 6 years of experience in mechanical design engineering, I've specialized in creating precision components 
+                        for HVAC systems, aerospace applications, and advanced manufacturing. My expertise spans from concept development 
+                        to final validation, with a proven track record of delivering innovative solutions that improve efficiency by up to 25%.
+                    </p>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        I've had the privilege of working with international teams at Copeland India and Emerson Climate Technologies, 
+                        where I've led cross-functional projects and mentored engineering teams. My passion lies in applying data-driven 
+                        design methodologies and advanced computational techniques to solve complex engineering challenges.
+                    </p>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="text-center p-4 bg-blue-50 rounded-lg">
+                            <div class="text-3xl font-bold text-blue-600">6+</div>
+                            <div class="text-sm text-gray-600">Years Experience</div>
+                        </div>
+                        <div class="text-center p-4 bg-blue-50 rounded-lg">
+                            <div class="text-3xl font-bold text-blue-600">25%</div>
+                            <div class="text-sm text-gray-600">Efficiency Improvement</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-6">
+                    <div class="card-hover bg-white p-6 rounded-xl shadow-lg border">
+                        <div class="text-blue-600 text-3xl mb-4">
+                            <i class="fas fa-cogs"></i>
+                        </div>
+                        <h4 class="font-semibold mb-2">Precision Design</h4>
+                        <p class="text-gray-600 text-sm">Advanced CAD modeling and GD&T expertise for complex mechanical systems</p>
+                    </div>
+                    <div class="card-hover bg-white p-6 rounded-xl shadow-lg border">
+                        <div class="text-blue-600 text-3xl mb-4">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h4 class="font-semibold mb-2">Data-Driven Analysis</h4>
+                        <p class="text-gray-600 text-sm">FEA, CFD, and computational methods for optimized performance</p>
+                    </div>
+                    <div class="card-hover bg-white p-6 rounded-xl shadow-lg border">
+                        <div class="text-blue-600 text-3xl mb-4">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h4 class="font-semibold mb-2">Team Leadership</h4>
+                        <p class="text-gray-600 text-sm">Mentoring and training engineering teams in advanced design principles</p>
+                    </div>
+                    <div class="card-hover bg-white p-6 rounded-xl shadow-lg border">
+                        <div class="text-blue-600 text-3xl mb-4">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <h4 class="font-semibold mb-2">Global Experience</h4>
+                        <p class="text-gray-600 text-sm">International project management and cross-cultural collaboration</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gradient mb-4">Technical Skills</h2>
+                <p class="text-xl text-gray-600">Expertise across the mechanical engineering spectrum</p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-2xl font-bold mb-8 text-gray-900">Design & Analysis</h3>
+                    <div class="space-y-6">
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="font-medium">NX, Creo, CATIA</span>
+                                <span class="text-gray-600">95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="font-medium">SolidWorks, Fusion 360</span>
+                                <span class="text-gray-600">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="font-medium">FEA Analysis (ANSYS)</span>
+                                <span class="text-gray-600">88%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 88%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="font-medium">CFD Thermal Analysis</span>
+                                <span class="text-gray-600">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="font-medium">GD&T Standards</span>
+                                <span class="text-gray-600">92%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 92%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-2xl font-bold mb-8 text-gray-900">Programming & Data</h3>
+                    <div class="space-y-6">
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="font-medium">Python (NumPy, Pandas)</span>
+                                <span class="text-gray-600">80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="font-medium">MATLAB/Simulink</span>
+                                <span class="text-gray-600">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="font-medium">Power BI, Tableau</span>
+                                <span class="text-gray-600">75%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="font-medium">SQL Database</span>
+                                <span class="text-gray-600">70%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 70%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="font-medium">Data Visualization</span>
+                                <span class="text-gray-600">82%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 82%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-16 grid md:grid-cols-3 gap-8">
+                <div class="card-hover bg-white p-8 rounded-xl shadow-lg border text-center">
+                    <div class="text-blue-600 text-4xl mb-4">
+                        <i class="fas fa-snowflake"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4">HVAC Systems</h4>
+                    <p class="text-gray-600 mb-4">Scroll compressor design, heat pump systems, thermal management</p>
+                    <div class="text-sm text-blue-600 font-medium">Specialization</div>
+                </div>
+                <div class="card-hover bg-white p-8 rounded-xl shadow-lg border text-center">
+                    <div class="text-blue-600 text-4xl mb-4">
+                        <i class="fas fa-plane"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4">Aerospace</h4>
+                    <p class="text-gray-600 mb-4">Turbomachinery, structural analysis, precision manufacturing</p>
+                    <div class="text-sm text-blue-600 font-medium">Focus Area</div>
+                </div>
+                <div class="card-hover bg-white p-8 rounded-xl shadow-lg border text-center">
+                    <div class="text-blue-600 text-4xl mb-4">
+                        <i class="fas fa-industry"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4">Manufacturing</h4>
+                    <p class="text-gray-600 mb-4">Process optimization, automation, quality systems</p>
+                    <div class="text-sm text-blue-600 font-medium">Experience</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gradient mb-4">Featured Projects</h2>
+                <p class="text-xl text-gray-600">Innovative solutions that deliver measurable impact</p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-8">
+                <div class="project-card p-8 rounded-xl card-hover">
+                    <div class="flex items-start justify-between mb-6">
+                        <div>
+                            <h3 class="text-2xl font-bold mb-2">Scroll Compressor Optimization</h3>
+                            <div class="flex items-center text-blue-600 text-sm font-medium">
+                                <i class="fas fa-building mr-2"></i>
+                                Copeland India Pvt Ltd
+                            </div>
+                        </div>
+                        <div class="text-blue-600 text-3xl">
+                            <i class="fas fa-cogs"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Led the design and optimization of high-efficiency scroll compressors for HVAC applications. 
+                        Achieved 10% efficiency improvement through advanced geometry optimization and dynamic balancing calculations.
+                    </p>
+                    <div class="grid grid-cols-2 gap-4 mb-6">
+                        <div class="text-center p-3 bg-white rounded-lg">
+                            <div class="text-2xl font-bold text-blue-600">10%</div>
+                            <div class="text-xs text-gray-600">Efficiency Gain</div>
+                        </div>
+                        <div class="text-center p-3 bg-white rounded-lg">
+                            <div class="text-2xl font-bold text-blue-600">25%</div>
+                            <div class="text-xs text-gray-600">Reliability Improvement</div>
+                        </div>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-blue-100 text-blue-700 text-xs rounded-full">NX CAD</span>
+                        <span class="px-3 py-1 bg-blue-100 text-blue-700 text-xs rounded-full">FEA Analysis</span>
+                        <span class="px-3 py-1 bg-blue-100 text-blue-700 text-xs rounded-full">MATLAB</span>
+                        <span class="px-3 py-1 bg-blue-100 text-blue-700 text-xs rounded-full">GD&T</span>
+                    </div>
+                </div>
+                
+                <div class="project-card p-8 rounded-xl card-hover">
+                    <div class="flex items-start justify-between mb-6">
+                        <div>
+                            <h3 class="text-2xl font-bold mb-2">Cable Tension Control System</h3>
+                            <div class="flex items-center text-blue-600 text-sm font-medium">
+                                <i class="fas fa-university mr-2"></i>
+                                Technical University of Liberec
+                            </div>
+                        </div>
+                        <div class="text-blue-600 text-3xl">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Developed alternative mechanical system for cable tension control in nanofiber production machines. 
+                        Replaced expensive servo-motor systems with cost-effective gravitational potential energy solutions.
+                    </p>
+                    <div class="grid grid-cols-2 gap-4 mb-6">
+                        <div class="text-center p-3 bg-white rounded-lg">
+                            <div class="text-2xl font-bold text-blue-600">60%</div>
+                            <div class="text-xs text-gray-600">Cost Reduction</div>
+                        </div>
+                        <div class="text-center p-3 bg-white rounded-lg">
+                            <div class="text-2xl font-bold text-blue-600">425%</div>
+                            <div class="text-xs text-gray-600">Efficiency Increase</div>
+                        </div>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-blue-100 text-blue-700 text-xs rounded-full">CATIA</span>
+                        <span class="px-3 py-1 bg-blue-100 text-blue-700 text-xs rounded-full">Creo</span>
+                        <span class="px-3 py-1 bg-blue-100 text-blue-700 text-xs rounded-full">Simulations</span>
+                        <span class="px-3 py-1 bg-blue-100 text-blue-700 text-xs rounded-full">Prototyping</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-12 text-center">
+                <a href="#contact" class="inline-flex items-center bg-blue-600 text-white px-8 py-3 rounded-full font-semibold hover:bg-blue-700 transition-colors">
+                    <i class="fas fa-eye mr-2"></i>
+                    View Full Portfolio
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gradient mb-4">Professional Experience</h2>
+                <p class="text-xl text-gray-600">Building excellence across global engineering teams</p>
+            </div>
+            
+            <div class="space-y-12">
+                <div class="card-hover bg-white p-8 rounded-xl shadow-lg border-l-4 border-blue-600">
+                    <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between mb-6">
+                        <div>
+                            <h3 class="text-2xl font-bold text-gray-900">Engineer II - Product Design</h3>
+                            <div class="flex items-center text-blue-600 font-medium mt-2">
+                                <i class="fas fa-building mr-2"></i>
+                                Copeland India Pvt Ltd
+                            </div>
+                        </div>
+                        <div class="text-gray-600 mt-4 lg:mt-0">
+                            <i class="fas fa-calendar mr-2"></i>
+                            October 2023 - Present
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-6">
+                        Leading design and development of scroll compressors and heat pump systems for HVAC applications. 
+                        Specialized in precision component design, thermal analysis, and system optimization.
+                    </p>
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <h4 class="font-semibold mb-3 text-gray-900">Key Responsibilities</h4>
+                            <ul class="space-y-2 text-gray-600">
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-blue-600 mt-1 mr-2 text-sm"></i>
+                                    Led scroll compressor design and optimization projects
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-blue-600 mt-1 mr-2 text-sm"></i>
+                                    Performed dynamic load and balancing calculations
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-blue-600 mt-1 mr-2 text-sm"></i>
+                                    Conducted FEA and CFD analysis for thermal systems
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-blue-600 mt-1 mr-2 text-sm"></i>
+                                    Mentored 8+ engineers in design principles
+                                </li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold mb-3 text-gray-900">Achievements</h4>
+                            <div class="grid grid-cols-2 gap-4">
+                                <div class="text-center p-3 bg-blue-50 rounded-lg">
+                                    <div class="text-2xl font-bold text-blue-600">25%</div>
+                                    <div class="text-xs text-gray-600">Reliability Improvement</div>
+                                </div>
+                                <div class="text-center p-3 bg-blue-50 rounded-lg">
+                                    <div class="text-2xl font-bold text-blue-600">10%</div>
+                                    <div class="text-xs text-gray-600">Efficiency Gain</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card-hover bg-white p-8 rounded-xl shadow-lg border-l-4 border-blue-600">
+                    <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between mb-6">
+                        <div>
+                            <h3 class="text-2xl font-bold text-gray-900">Junior Design Engineer</h3>
+                            <div class="flex items-center text-blue-600 font-medium mt-2">
+                                <i class="fas fa-building mr-2"></i>
+                                Emerson Climate Technologies, Czech Republic
+                            </div>
+                        </div>
+                        <div class="text-gray-600 mt-4 lg:mt-0">
+                            <i class="fas fa-calendar mr-2"></i>
+                            April 2021 - August 2023
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-6">
+                        Managed concurrent mechanical design projects for heat pump and compressor systems. 
+                        Specialized in rapid prototyping and cost-effective design solutions.
+                    </p>
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <h4 class="font-semibold mb-3 text-gray-900">Key Projects</h4>
+                            <ul class="space-y-2 text-gray-600">
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-blue-600 mt-1 mr-2 text-sm"></i>
+                                    5 concurrent design projects management
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-blue-600 mt-1 mr-2 text-sm"></i>
+                                    High-pressure design delivery in 2 weeks
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-blue-600 mt-1 mr-2 text-sm"></i>
+                                    Manufacturing process optimization
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-blue-600 mt-1 mr-2 text-sm"></i>
+                                    Team training and mentoring programs
+                                </li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold mb-3 text-gray-900">Impact</h4>
+                            <div class="grid grid-cols-2 gap-4">
+                                <div class="text-center p-3 bg-blue-50 rounded-lg">
+                                    <div class="text-2xl font-bold text-blue-600">50%</div>
+                                    <div class="text-xs text-gray-600">Time Reduction</div>
+                                </div>
+                                <div class="text-center p-3 bg-blue-50 rounded-lg">
+                                    <div class="text-2xl font-bold text-blue-600">30%</div>
+                                    <div class="text-xs text-gray-600">Cost Savings</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gradient mb-4">Let's Connect</h2>
+                <p class="text-xl text-gray-600">Ready to bring engineering excellence to your team</p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-2xl font-bold mb-8 text-gray-900">Get In Touch</h3>
+                    <div class="space-y-6">
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-envelope text-blue-600"></i>
+                            </div>
+                            <div>
+                                <div class="font-semibold">Email</div>
+                                <div class="text-gray-600">muraliprasathbalu@gmail.com</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-phone text-blue-600"></i>
+                            </div>
+                            <div>
+                                <div class="font-semibold">Phone</div>
+                                <div class="text-gray-600">+91 944 577 3937</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-map-marker-alt text-blue-600"></i>
+                            </div>
+                            <div>
+                                <div class="font-semibold">Location</div>
+                                <div class="text-gray-600">Bangalore, India (Open to Relocation)</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mr-4">
+                                <i class="fab fa-linkedin text-blue-600"></i>
+                            </div>
+                            <div>
+                                <div class="font-semibold">LinkedIn</div>
+                                <div class="text-gray-600">
+                                    <a href="https://linkedin.com/in/muraliprasathbalu" target="_blank" class="text-blue-600 hover:underline">
+                                        linkedin.com/in/muraliprasathbalu
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form p-8 rounded-xl">
+                    <h3 class="text-2xl font-bold mb-8 text-gray-900">Send a Message</h3>
+                    <form class="space-y-6">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Name</label>
+                            <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent" placeholder="Your Name">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Email</label>
+                            <input type="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent" placeholder="your@email.com">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Subject</label>
+                            <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent" placeholder="Job Opportunity / Collaboration">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Message</label>
+                            <textarea rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent" placeholder="Tell me about the opportunity..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-blue-600 text-white py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <div class="text-2xl font-bold mb-4">Murali Prasath Balu</div>
+                <p class="text-gray-400 mb-6">Senior Mechanical Design Engineer</p>
+                <div class="flex justify-center space-x-6 mb-8">
+                    <a href="https://linkedin.com/in/muraliprasathbalu" target="_blank" class="text-gray-400 hover:text-white transition-colors">
+                        <i class="fab fa-linkedin text-2xl"></i>
+                    </a>
+                    <a href="mailto:muraliprasathbalu@gmail.com" class="text-gray-400 hover:text-white transition-colors">
+                        <i class="fas fa-envelope text-2xl"></i>
+                    </a>
+                    <a href="tel:+919445773937" class="text-gray-400 hover:text-white transition-colors">
+                        <i class="fas fa-phone text-2xl"></i>
+                    </a>
+                </div>
+                <div class="border-t border-gray-800 pt-8">
+                    <p class="text-gray-400 text-sm">
+                        © 2025 Murali Prasath Balu. All rights reserved. | Designed for Engineering Excellence
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Vanta.js background
+        VANTA.BIRDS({
+            el: "#vanta-bg",
+            mouseControls: true,
+            touchControls: true,
+            gyroControls: false,
+            minHeight: 200.00,
+            minWidth: 200.00,
+            scale: 1.00,
+            scaleMobile: 1.00,
+            backgroundColor: 0x1e3a8a,
+            color1: 0x3b82f6,
+            color2: 0x60a5fa,
+            birdSize: 1.20,
+            wingSpan: 25.00,
+            speedLimit: 3.00,
+            separation: 20.00,
+            alignment: 20.00,
+            cohesion: 20.00,
+            quantity: 3.00
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Mobile menu toggle
+        function toggleMobileMenu() {
+            // Add mobile menu functionality here
+            console.log('Mobile menu toggled');
+        }
+
+        // Form submission
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your message! I will get back to you soon.');
+        });
+
+        // Animate skill bars on scroll
+        const observerOptions = {
+            threshold: 0.5,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const skillBars = entry.target.querySelectorAll('.skill-progress');
+                    skillBars.forEach(bar => {
+                        const width = bar.style.width;
+                        bar.style.width = '0%';
+                        setTimeout(() => {
+                            bar.style.width = width;
+                        }, 100);
+                    });
+                }
+            });
+        }, observerOptions);
+
+        const skillsSection = document.querySelector('#skills');
+        if (skillsSection) {
+            observer.observe(skillsSection);
+        }
+    </script>
+</body>
+</html>
